@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-01T10:56:33.673252+00:00",
+  "generatedAt": "2026-12-02T17:28:27.904847+00:00",
   "timezone": "Africa/Cairo",
   "partial": false,
-  "fromDay": "2026-12-01",
-  "throughDay": "2026-12-31",
+  "fromDay": "2026-12-02",
+  "throughDay": "2027-01-01",
   "sources": {
     "egypt": {
       "status": "ok",
@@ -15,36 +15,6 @@
     }
   },
   "matches": [
-    {
-      "id": "401912490",
-      "league": "الكونفدرالية",
-      "leagueId": "caf.confed",
-      "home": "CR Belouizdad",
-      "away": "Douanes",
-      "kickoff": "2026-12-01T19:00Z",
-      "day": "2026-12-01",
-      "homeLogo": "",
-      "awayLogo": "",
-      "homeColor": "000000",
-      "awayColor": "000000",
-      "priority": 75,
-      "source": "espn"
-    },
-    {
-      "id": "401879221",
-      "league": "الدوري الإنجليزي",
-      "leagueId": "eng.1",
-      "home": "Coventry City",
-      "away": "Ipswich Town",
-      "kickoff": "2026-12-01T20:00Z",
-      "day": "2026-12-01",
-      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
-      "homeColor": "87cced",
-      "awayColor": "0000fa",
-      "priority": 65,
-      "source": "espn"
-    },
     {
       "id": "401882698",
       "league": "الدوري الإسباني",
@@ -163,6 +133,66 @@
       "homeColor": "f28800",
       "awayColor": "c8102e",
       "priority": 65,
+      "source": "espn"
+    },
+    {
+      "id": "401878749",
+      "league": "الدوري الإنجليزي",
+      "leagueId": "eng.1",
+      "home": "Tottenham Hotspur",
+      "away": "Fulham",
+      "kickoff": "2026-12-03T20:00Z",
+      "day": "2026-12-03",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
+      "homeColor": "ffffff",
+      "awayColor": "ffffff",
+      "priority": 90,
+      "source": "espn"
+    },
+    {
+      "id": "401900867",
+      "league": "الدوري السعودي",
+      "leagueId": "ksa.1",
+      "home": "Al Hilal",
+      "away": "Al Diriyah",
+      "kickoff": "2026-12-03T17:30Z",
+      "day": "2026-12-03",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/929.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/131746.png",
+      "homeColor": "1c31ce",
+      "awayColor": "000000",
+      "priority": 75,
+      "source": "espn"
+    },
+    {
+      "id": "401900440",
+      "league": "الدوري السعودي",
+      "leagueId": "ksa.1",
+      "home": "Al Shabab",
+      "away": "Al Ettifaq",
+      "kickoff": "2026-12-03T14:40Z",
+      "day": "2026-12-03",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/793.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/8363.png",
+      "homeColor": "FFAC1C",
+      "awayColor": "00b32c",
+      "priority": 50,
+      "source": "espn"
+    },
+    {
+      "id": "401900864",
+      "league": "الدوري السعودي",
+      "leagueId": "ksa.1",
+      "home": "Al Taawoun",
+      "away": "Abha",
+      "kickoff": "2026-12-03T14:45Z",
+      "day": "2026-12-03",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/18459.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/21833.png",
+      "homeColor": "eef209",
+      "awayColor": "AED6F1",
+      "priority": 50,
       "source": "espn"
     }
   ]
