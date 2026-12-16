@@ -1,50 +1,20 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-15T16:02:18.812373+00:00",
+  "generatedAt": "2026-12-16T09:51:34.431220+00:00",
   "timezone": "Africa/Cairo",
   "partial": false,
-  "fromDay": "2026-12-15",
-  "throughDay": "2027-01-14",
+  "fromDay": "2026-12-16",
+  "throughDay": "2027-01-15",
   "sources": {
     "egypt": {
       "status": "ok",
-      "fetchedAt": "2026-12-09T06:46:37.133566+00:00",
+      "fetchedAt": "2026-12-16T09:51:34.431220+00:00",
       "sourceUrl": "https://ar.wikipedia.org/wiki/%D9%82%D8%A7%D8%A6%D9%85%D8%A9_%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA_%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A_%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A_%D8%A7%D9%84%D9%85%D9%85%D8%AA%D8%A7%D8%B2_2026-27",
       "license": "CC BY-SA",
-      "latestDay": "2026-10-31"
+      "latestDay": "2026-12-10"
     }
   },
   "matches": [
-    {
-      "id": "401900854",
-      "league": "الدوري السعودي",
-      "leagueId": "ksa.1",
-      "home": "Al Ahli",
-      "away": "Al Ettifaq",
-      "kickoff": "2026-12-15T17:00Z",
-      "day": "2026-12-15",
-      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/8346.png",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/8363.png",
-      "homeColor": "078543",
-      "awayColor": "00b32c",
-      "priority": 75,
-      "source": "espn"
-    },
-    {
-      "id": "401900851",
-      "league": "الدوري السعودي",
-      "leagueId": "ksa.1",
-      "home": "Al Hazem",
-      "away": "Al Qadsiah",
-      "kickoff": "2026-12-15T14:50Z",
-      "day": "2026-12-15",
-      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/21964.png",
-      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/22022.png",
-      "homeColor": "ffd700",
-      "awayColor": "ffd700",
-      "priority": 50,
-      "source": "espn"
-    },
     {
       "id": "401900852",
       "league": "الدوري السعودي",
@@ -88,6 +58,36 @@
       "homeColor": "FFAC1C",
       "awayColor": "259EEE",
       "priority": 50,
+      "source": "espn"
+    },
+    {
+      "id": "401900848",
+      "league": "الدوري السعودي",
+      "leagueId": "ksa.1",
+      "home": "Al Riyadh",
+      "away": "Al Ittihad",
+      "kickoff": "2026-12-17T14:45Z",
+      "day": "2026-12-17",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/21965.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2276.png",
+      "homeColor": "000000",
+      "awayColor": "ffff00",
+      "priority": 75,
+      "source": "espn"
+    },
+    {
+      "id": "401900850",
+      "league": "الدوري السعودي",
+      "leagueId": "ksa.1",
+      "home": "Al Hilal",
+      "away": "Abha",
+      "kickoff": "2026-12-17T16:00Z",
+      "day": "2026-12-17",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/929.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/21833.png",
+      "homeColor": "1c31ce",
+      "awayColor": "AED6F1",
+      "priority": 75,
       "source": "espn"
     }
   ]
