@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-24T02:40:19.278486+00:00",
+  "generatedAt": "2026-12-25T02:36:22.887095+00:00",
   "timezone": "Africa/Cairo",
-  "partial": false,
-  "fromDay": "2026-12-24",
-  "throughDay": "2027-01-23",
+  "partial": true,
+  "fromDay": "2026-12-25",
+  "throughDay": "2027-01-24",
   "sources": {
     "egypt": {
       "status": "ok",
@@ -14,5 +14,111 @@
       "latestDay": "2026-12-10"
     }
   },
-  "matches": []
+  "matches": [
+    {
+      "id": "401878731",
+      "league": "الدوري الإنجليزي",
+      "leagueId": "eng.1",
+      "home": "Tottenham Hotspur",
+      "away": "AFC Bournemouth",
+      "kickoff": "2026-12-26T15:00Z",
+      "day": "2026-12-26",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
+      "homeColor": "ffffff",
+      "awayColor": "f42727",
+      "priority": 90,
+      "source": "espn"
+    },
+    {
+      "id": "401878733",
+      "league": "الدوري الإنجليزي",
+      "leagueId": "eng.1",
+      "home": "Hull City",
+      "away": "Liverpool",
+      "kickoff": "2026-12-26T17:30Z",
+      "day": "2026-12-26",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+      "homeColor": "f28800",
+      "awayColor": "d11317",
+      "priority": 90,
+      "source": "espn"
+    },
+    {
+      "id": "401878732",
+      "league": "الدوري الإنجليزي",
+      "leagueId": "eng.1",
+      "home": "Newcastle United",
+      "away": "Manchester City",
+      "kickoff": "2026-12-26T20:00Z",
+      "day": "2026-12-26",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+      "homeColor": "000000",
+      "awayColor": "99c5ea",
+      "priority": 90,
+      "source": "espn"
+    },
+    {
+      "id": "401878737",
+      "league": "الدوري الإنجليزي",
+      "leagueId": "eng.1",
+      "home": "Aston Villa",
+      "away": "Leeds United",
+      "kickoff": "2026-12-26T12:30Z",
+      "day": "2026-12-26",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
+      "homeColor": "660e36",
+      "awayColor": "ffffff",
+      "priority": 65,
+      "source": "espn"
+    },
+    {
+      "id": "401878734",
+      "league": "الدوري الإنجليزي",
+      "leagueId": "eng.1",
+      "home": "Fulham",
+      "away": "Brighton & Hove Albion",
+      "kickoff": "2026-12-26T15:00Z",
+      "day": "2026-12-26",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
+      "homeColor": "ffffff",
+      "awayColor": "0606fa",
+      "priority": 65,
+      "source": "espn"
+    },
+    {
+      "id": "401879196",
+      "league": "الدوري الإنجليزي",
+      "leagueId": "eng.1",
+      "home": "Ipswich Town",
+      "away": "Brentford",
+      "kickoff": "2026-12-26T15:00Z",
+      "day": "2026-12-26",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
+      "homeColor": "0000fa",
+      "awayColor": "f42727",
+      "priority": 65,
+      "source": "espn"
+    },
+    {
+      "id": "401879197",
+      "league": "الدوري الإنجليزي",
+      "leagueId": "eng.1",
+      "home": "Everton",
+      "away": "Sunderland",
+      "kickoff": "2026-12-26T15:00Z",
+      "day": "2026-12-26",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
+      "homeColor": "0606fa",
+      "awayColor": "EB172B",
+      "priority": 65,
+      "source": "espn"
+    }
+  ]
 }
