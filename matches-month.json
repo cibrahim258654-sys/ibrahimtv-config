@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-25T02:36:22.887095+00:00",
+  "generatedAt": "2026-12-26T02:21:51.022857+00:00",
   "timezone": "Africa/Cairo",
   "partial": true,
-  "fromDay": "2026-12-25",
-  "throughDay": "2027-01-24",
+  "fromDay": "2026-12-26",
+  "throughDay": "2027-01-25",
   "sources": {
     "egypt": {
       "status": "ok",
@@ -4858,6 +4858,66 @@
       "homeColor": "0000bf",
       "awayColor": "ffffff",
       "priority": 55,
+      "source": "espn"
+    },
+    {
+      "id": "401879160",
+      "league": "الدوري الإنجليزي",
+      "leagueId": "eng.1",
+      "home": "Leeds United",
+      "away": "Chelsea",
+      "kickoff": "2027-01-25T20:00Z",
+      "day": "2027-01-25",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
+      "homeColor": "ffffff",
+      "awayColor": "144992",
+      "priority": 90,
+      "source": "espn"
+    },
+    {
+      "id": "401872280",
+      "league": "كأس آسيا",
+      "leagueId": "afc.asian.cup",
+      "home": "Group C Winner",
+      "away": "3rd Place Group A",
+      "kickoff": "2027-01-25T20:00Z",
+      "day": "2027-01-25",
+      "homeLogo": "",
+      "awayLogo": "",
+      "homeColor": "000000",
+      "awayColor": "000000",
+      "priority": 85,
+      "source": "espn"
+    },
+    {
+      "id": "401872281",
+      "league": "كأس آسيا",
+      "leagueId": "afc.asian.cup",
+      "home": "Group E Winner",
+      "away": "Group D 2nd Place",
+      "kickoff": "2027-01-25T20:00Z",
+      "day": "2027-01-25",
+      "homeLogo": "",
+      "awayLogo": "",
+      "homeColor": "000000",
+      "awayColor": "000000",
+      "priority": 85,
+      "source": "espn"
+    },
+    {
+      "id": "401874863",
+      "league": "الدوري الإيطالي",
+      "leagueId": "ita.1",
+      "home": "Monza",
+      "away": "Lazio",
+      "kickoff": "2027-01-25T19:45Z",
+      "day": "2027-01-25",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4007.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/112.png",
+      "homeColor": "C8142F",
+      "awayColor": "74bde7",
+      "priority": 60,
       "source": "espn"
     }
   ]

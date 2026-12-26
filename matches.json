@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-25T02:36:22.887095+00:00",
+  "generatedAt": "2026-12-26T02:21:51.022857+00:00",
   "timezone": "Africa/Cairo",
   "partial": true,
-  "fromDay": "2026-12-25",
-  "throughDay": "2027-01-24",
+  "fromDay": "2026-12-26",
+  "throughDay": "2027-01-25",
   "sources": {
     "egypt": {
       "status": "ok",
@@ -118,6 +118,51 @@
       "homeColor": "0606fa",
       "awayColor": "EB172B",
       "priority": 65,
+      "source": "espn"
+    },
+    {
+      "id": "401878736",
+      "league": "الدوري الإنجليزي",
+      "leagueId": "eng.1",
+      "home": "Coventry City",
+      "away": "Chelsea",
+      "kickoff": "2026-12-27T14:00Z",
+      "day": "2026-12-27",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
+      "homeColor": "87cced",
+      "awayColor": "144992",
+      "priority": 90,
+      "source": "espn"
+    },
+    {
+      "id": "401879195",
+      "league": "الدوري الإنجليزي",
+      "leagueId": "eng.1",
+      "home": "Manchester United",
+      "away": "Nottingham Forest",
+      "kickoff": "2026-12-27T16:30Z",
+      "day": "2026-12-27",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
+      "homeColor": "da020e",
+      "awayColor": "c8102e",
+      "priority": 90,
+      "source": "espn"
+    },
+    {
+      "id": "401878735",
+      "league": "الدوري الإنجليزي",
+      "leagueId": "eng.1",
+      "home": "Crystal Palace",
+      "away": "Arsenal",
+      "kickoff": "2026-12-27T19:00Z",
+      "day": "2026-12-27",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
+      "homeColor": "0202fb",
+      "awayColor": "e20520",
+      "priority": 90,
       "source": "espn"
     }
   ]
